@@ -1,0 +1,2 @@
+# qr-proyecto
+actividad escolar 
