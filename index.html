@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los Códigos QR Son Puentes Mágicos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e8ba3 100%);
+            color: #fff;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 15px;
+            margin-bottom: 40px;
+            backdrop-filter: blur(10px);
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            background: linear-gradient(45deg, #ffd700, #ffed4e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .quote {
+            font-size: 1.8em;
+            font-style: italic;
+            color: #ffd700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            margin: 20px 0;
+        }
+
+        .image-container {
+            text-align: center;
+            margin: 40px 0;
+            animation: fadeIn 1s ease-in;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease;
+        }
+
+        .image-container img:hover {
+            transform: scale(1.02);
+        }
+
+        .content {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            margin-bottom: 30px;
+            animation: slideUp 0.8s ease-out;
+        }
+
+        h2 {
+            color: #ffd700;
+            margin-bottom: 15px;
+            font-size: 2em;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+
+        h3 {
+            color: #ffed4e;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        p {
+            margin-bottom: 15px;
+            font-size: 1.1em;
+            text-align: justify;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .feature-icon {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 15px;
+            margin-top: 40px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+            
+            .quote {
+                font-size: 1.3em;
+            }
+            
+            h2 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Los Códigos QR Son Puentes Mágicos</h1>
+            <p class="quote">"Leonidas Vladimir Mendoza Ruiz 2 A. Escuela Secundaria Federal N6 Dr. Alfonso Garcia Robles"</p>
+        </header>
+
+        <div class="image-container">
+            <img src="portada.jpg" alt="Los Códigos QR Son Puentes Mágicos">
+        </div>
+
+        <div class="content">
+            <h2>¿Qué son los Códigos QR?</h2>
+            <p>
+                Los códigos QR (Quick Response) son códigos de barras bidimensionales que fueron inventados en 1994 por la empresa japonesa Denso Wave. Estos pequeños cuadrados pixelados tienen la capacidad de almacenar información que puede ser leída rápidamente por dispositivos móviles.
+            </p>
+            <p>
+                Como verdaderos <strong>puentes mágicos</strong>, los códigos QR conectan el mundo físico con el mundo digital de manera instantánea. Con solo apuntar la cámara de tu smartphone, puedes acceder a sitios web, descargar aplicaciones, realizar pagos, ver menús de restaurantes, y mucho más.
+            </p>
+
+            <h3>¿Cómo funcionan?</h3>
+            <p>
+                Los códigos QR utilizan patrones de cuadrados negros y blancos que representan datos binarios. Cuando escaneas un código QR con tu teléfono, la cámara captura la imagen, el software la decodifica y ejecuta la acción programada, ya sea abrir una URL, mostrar texto, o conectarse a una red Wi-Fi.
+            </p>
+
+            <h3>La Magia de la Conexión Instantánea</h3>
+            <p>
+                En un mundo cada vez más digitalizado, los códigos QR actúan como portales que eliminan barreras entre lo tangible y lo virtual. No necesitas escribir largas direcciones web ni buscar información manualmente. Un simple escaneo y estás conectado. Esta es la verdadera magia de los códigos QR: la simplicidad y la velocidad.
+            </p>
+        </div>
+
+        <div class="content">
+            <h2>Aplicaciones de los Códigos QR</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Pagos Móviles</h3>
+                    <p>Realiza transacciones rápidas y seguras</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🍽️</div>
+                    <h3>Menús Digitales</h3>
+                    <p>Accede a menús sin contacto físico</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎫</div>
+                    <h3>Boletos Electrónicos</h3>
+                    <p>Entradas para eventos y viajes</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Marketing</h3>
+                    <p>Conecta campañas físicas con digitales</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔐</div>
+                    <h3>Autenticación</h3>
+                    <p>Verificación de identidad segura</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3>Educación</h3>
+                    <p>Acceso a recursos educativos</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="content">
+            <h2>El Futuro de los Códigos QR</h2>
+            <p>
+                Los códigos QR continúan evolucionando. Ahora pueden ser personalizados con colores, logos y diseños creativos. Su uso se ha expandido exponencialmente, especialmente después de la pandemia, convirtiéndose en herramientas esenciales para negocios, educación y vida cotidiana.
+            </p>
+            <p>
+                Estos <em>puentes mágicos</em> seguirán transformando la manera en que interactuamos con el mundo que nos rodea, haciendo que la tecnología sea más accesible, intuitiva y omnipresente.
+            </p>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 - Los Códigos QR Son Puentes Mágicos</p>
+            <p>Taller de computacion | Conceptos QR</p>
+        </footer>
+    </div>
+</body>
+</html>
+
